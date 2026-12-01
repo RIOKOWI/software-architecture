@@ -154,3 +154,22 @@
 [https://www.youtube.com/watch?v=ms6ltwRC1sE&list=PL-CtdCApEFH8Kj1lGRLPJbAsVYIDwe1e_&index=7](https://www.youtube.com/watch?v=ms6ltwRC1sE&list=PL-CtdCApEFH8Kj1lGRLPJbAsVYIDwe1e_&index=7)
 
 ---
+
+# CARA SIMPAN DATA KTP
+## CARA SIMPAN DATA KTP
+- baca dulu regulasi : [UU PDP NO 27 2022](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022)
+- harus ada persetujuan pemilik data pribadi
+- harus menjamin keamanan data
+- foto ktp atau sim harus di encrypt dan key nya harus berbeda beda
+- simpan foto ktp, sim, dll gak di rekomen dengan cara blob di db, tetapi simpan di cloud storage indo atau local disk
+- kalo bisa gak ada yang boleh akses data(ktp) user lain, selain data(ktp) dirinya sendiri
+- kalo user ingin melihat data ktp nya sendiri, buat sistem yang harus memasukkan pin lalu jika sukses user bisa lihat data ktp nya sendiri
+- harusnya semua aplikasi wajib implement destroy/hapus data pribadi user yang ingin menghapus data pribadinya atau menonaktifkan akunnya, kecuali data transaksi app agar relasi data nya tidak rusak
+
+- contoh gambar :
+[system-design\KTP.excalidraw.png](system-design\KTP.excalidraw.png)
+
+## SOURCE 
+[https://www.youtube.com/watch?v=7wQpnHEnENo&list=PLTI1FStk4a0w&index=10](https://www.youtube.com/watch?v=7wQpnHEnENo&list=PLTI1FStk4a0w&index=10)
+
+---
