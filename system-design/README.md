@@ -155,6 +155,22 @@
 
 ---
 
+# CARA SIMPAN DATA KARTU KREDIT
+## CARA SIMPAN DATA KARTU KREDIT
+- kalo ingin menyimpan data kartu kredit bahkan data nya hanya lewat saja harus mengikuti sertifikasi PCI DSS (Payment Card Industry Data Security Standard) kalo tidak bakal kena denda
+- solusi jika tidak mau sertifikasi ya dengan implement/pakai payment gateway
+- kalo ingin menyimpan data kartu kredit di app pribadi wajib pci dss, gak boleh log cc di manapun kalaupun mau di log harus di masking 69696-*****-***, gak boleh simpan plain data cc ke db wajib di encrypt algoritma sesuai dengan aturan pci dss, secret key buat encrypt dan decrypt tiap user harus beda, data cvv haram di simpan,log apapun itu yang boleh nomor ccc dan expired date
+- proses recurring ada endpoint nya tersendiri di sediakan oleh bank ISO 8583
+
+
+- contoh gambar :
+[system-design\CC.excalidraw.png](system-design\CC.excalidraw.png)
+
+## SOURCE 
+[https://www.youtube.com/watch?v=ro8PWDoulW0&t=86s](https://www.youtube.com/watch?v=ro8PWDoulW0&t=86s)
+
+---
+
 # CARA SIMPAN DATA KTP
 ## CARA SIMPAN DATA KTP
 - baca dulu regulasi : [UU PDP NO 27 2022](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022)
